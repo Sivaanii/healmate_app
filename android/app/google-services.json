@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "819195378704",
+    "project_id": "healmate-4083c",
+    "storage_bucket": "healmate-4083c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:819195378704:android:6185dbd276a8eecac1de95",
+        "android_client_info": {
+          "package_name": "com.healmate.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoX37whV9zcBDPl1U-0dDmdIViXUiNffc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:819195378704:android:15f4033bf3323156c1de95",
+        "android_client_info": {
+          "package_name": "com.healmate_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoX37whV9zcBDPl1U-0dDmdIViXUiNffc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
